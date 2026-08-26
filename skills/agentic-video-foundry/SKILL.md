@@ -1,6 +1,6 @@
 ---
 name: agentic-video-foundry
-description: Orchestrate Agentic Video Foundry, a complete and repeatable short-form video workflow from creative brief, script and art direction through renderer, extensible style and scene routing, original recurring mascot/IP design, provider-selectable ElevenLabs or Volcengine voice/music/SFX generation, real product-demo evidence, Text-to-Lottie assets, timestamped captions, deterministic animation, audio mixing, rendering, visual and technical QA, delivery, and learning capture. Use when Codex is asked to make, revise, polish, render, or standardize a vertical video for Xiaohongshu, Douyin, TikTok, Reels, Shorts, Bilibili, product demos, knowledge sharing, or social promotion, especially when the request includes a named visual style such as torn-paper collage stop motion or comic pop-art print, a recurring mascot or character, narration, background music, sound effects, programmatic motion graphics, reusable scenes, or repeated future production.
+description: Produce, revise, analyze, render, and deliver auditable short-form videos through Agentic Video Foundry. Use for vertical social videos, product demos, knowledge sharing, existing talking-head or interview transcript and chapter recovery, full-screen MG inserts, reusable motion scenes, recurring mascot/IP, narration, music, SFX, captions, deterministic rendering, audio mastering, and final visual/technical QA. Routes style, renderer, evidence, audio provider, delivery, and learning capture without treating a script or successful render command as the finished result.
 ---
 
 # Agentic Video Foundry
@@ -19,6 +19,8 @@ Read [references/style-routing.md](references/style-routing.md) when the user na
 For comic pop art, four-color print, halftone panels, speech bubbles, or sharp marketing motion, read [references/styles/comic-pop-art-motion.md](references/styles/comic-pop-art-motion.md) and copy its preset JSON before implementation.
 
 Read [references/mascot-production.md](references/mascot-production.md) only when the video needs an original recurring mascot/IP, character action variants, transparent character stickers, or stop-motion pose frames. Select the visual style first, then let the mascot inherit that style's material and motion grammar; do not load the mascot module for videos without a recurring character.
+
+Read [references/existing-video-analysis.md](references/existing-video-analysis.md) when the user supplies an existing talking-head, interview, lecture, or product video and asks to recover its spoken script, organize chapters, choose explanatory MG beats, or composite inserts back into the source. This mode keeps source inspection, transcript evidence, editorial summaries, insertion planning, and final media QC as separate evidence layers.
 
 ## Execute the workflow
 
